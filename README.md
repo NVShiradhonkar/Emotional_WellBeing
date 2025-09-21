@@ -1,2 +1,2 @@
 # Emotional_WellBeing
-Emotional WellBeing Chatbot
+Emotional WellBeing Chatbot - Welness
